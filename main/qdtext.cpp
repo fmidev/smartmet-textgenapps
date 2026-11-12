@@ -11,6 +11,7 @@
 #include <boost/tokenizer.hpp>
 #include <calculator/Config.h>
 #include <calculator/Settings.h>
+#include <calculator/TextGenPosixTime.h>
 #include <calculator/WeatherArea.h>
 #include <fmt/chrono.h>
 #include <fmt/format.h>
@@ -18,8 +19,12 @@
 #include <macgyver/Exception.h>
 #include <newbase/NFmiCmdLine.h>
 #include <newbase/NFmiFileSystem.h>
+#include <newbase/NFmiPoint.h>
 #include <newbase/NFmiSettings.h>
+#include <newbase/NFmiStatus.h>
+#include <newbase/NFmiString.h>
 #include <newbase/NFmiStringTools.h>
+#include <newbase/NFmiSvgPath.h>
 #include <textgen/Dictionary.h>
 #include <textgen/DictionaryFactory.h>
 #include <textgen/Document.h>
@@ -31,10 +36,17 @@
 #include <cstdlib>  // putenv
 #include <ctime>    // tzset
 #include <fstream>
+#include <iostream>
 #include <list>
+#include <locale>
 #include <map>
+#include <memory>
 #include <ogrsf_frmts.h>
+#include <sstream>
 #include <stdexcept>
+#include <string>
+#include <utility>
+#include <vector>
 
 using std::cerr;
 using std::cout;
