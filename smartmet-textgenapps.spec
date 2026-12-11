@@ -4,7 +4,7 @@ Summary: Weather text generator binary
 Name: %{RPMNAME}
 Version: 26.12.3
 Release: 1%{?dist}.fmi
-License: FMI
+License: MIT
 Group: Development/Tools
 URL: https://github.com/fmidev/smartmet-textgenapps
 Source0: %{name}.tar.gz
